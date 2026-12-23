@@ -11,6 +11,8 @@ pnpm install
 pnpm dev
 ```
 
+Give each app its own explicit port in its `dev` script. The web app uses `3000` and the docs site uses `3001`. Choose an unused port for each new app so they can all start together with `pnpm dev`.
+
 ## Development Workflow
 
 1. Create a feature branch from `main`:
